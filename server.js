@@ -6,3 +6,4 @@ console.log("aswin")
 //git add . -->select all files
 //git commit -m "message" --->to save
 //git status
+//git checkout -b branchname
